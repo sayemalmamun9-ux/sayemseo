@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaclite.com On-Page SEO Case Study | Md Sayem Al Mamun</title>
+  <meta name="description" content="On-page SEO & semantic restructuring case study for Evaclite.com by Md Sayem Al Mamun — covering 14+ commercial, use-case, and blog pages with Google Search Console performance highlights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --ink-subtle: #64748b;
+      --border: #e2e8f0;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --primary-soft: #ccfbf1;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --purple: #6d28d9;
+      --purple-soft: #ede9fe;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a {
+      color: var(--ink-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .btn-cta {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-cta:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4rem 0 3rem;
+      background: radial-gradient(circle at top right, #ccfbf1 0%, transparent 45%),
+                  radial-gradient(circle at bottom left, #e0f2fe 0%, transparent 40%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .badge.status {
+      background: var(--primary-soft);
+      border-color: #99f6e4;
+      color: var(--primary-dark);
+    }
+
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      max-width: 840px;
+      margin-bottom: 1rem;
+    }
+
+    .hero p.lead {
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+      max-width: 740px;
+      margin-bottom: 2rem;
+    }
+
+    /* Meta Strip */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .meta-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-subtle);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .meta-value {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    /* Sections */
+    section {
+      padding: 3.5rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 2rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      color: var(--ink-muted);
+      max-width: 700px;
+      font-size: 0.98rem;
+    }
+
+    /* GSC Performance Cards */
+    .gsc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gsc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.6rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .gsc-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gsc-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+    }
+
+    .gsc-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #0369a1;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem;
+    }
+
+    .kpi-box {
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .kpi-box.clicks {
+      background: #eff6ff;
+      border-color: #bfdbfe;
+    }
+
+    .kpi-box.impressions {
+      background: #f5f3ff;
+      border-color: #ddd6fe;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi-number {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.7rem;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .kpi-box.clicks .kpi-number {
+      color: #1d4ed8;
+    }
+
+    .kpi-box.impressions .kpi-number {
+      color: var(--purple);
+    }
+
+    .gsc-note {
+      margin-top: 1rem;
+      font-size: 0.84rem;
+      color: var(--ink-subtle);
+    }
+
+    /* Two-column Context & Strategy */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .card p {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .checklist {
+      list-style: none;
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .checklist li {
+      position: relative;
+      padding-left: 1.65rem;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .checklist strong {
+      color: var(--ink);
+    }
+
+    /* Execution Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.93rem;
+    }
+
+    thead {
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      padding: 1rem 1.25rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-subtle);
+      font-weight: 700;
+    }
+
+    td {
+      padding: 1.1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td strong {
+      color: var(--ink);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .url-tag {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 0.15rem 0.45rem;
+      border-radius: 6px;
+      color: var(--ink);
+      margin: 0.15rem 0.2rem 0.15rem 0;
+    }
+
+    /* Deliverables Grid */
+    .deliverables-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .deliv-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .deliv-item h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+      color: var(--ink);
+    }
+
+    .deliv-item p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Scope Banner */
+    .scope-box {
+      margin-top: 1.5rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.35rem;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .scope-box strong {
+      color: var(--ink);
+    }
+
+    /* Footer CTA */
+    .footer-cta {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: var(--radius-lg);
+      padding: 2.75rem 2rem;
+      margin: 1rem 0 3.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .footer-cta h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-cta p {
+      color: #cbd5e1;
+      max-width: 560px;
+      font-size: 0.96rem;
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .btn-light {
+      background: #ffffff;
+      color: #0f172a !important;
+      padding: 0.7rem 1.3rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .btn-outline-light {
+      border: 1px solid #475569;
+      color: #f8fafc !important;
+      padding: 0.7rem 1.3rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--ink-subtle);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>SayemSEO &middot; Portfolio Case Study</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#performance">Performance</a>
+        <a href="#strategy">Strategy</a>
+        <a href="#execution">Execution</a>
+        <a href="#deliverables">Deliverables</a>
+        <a href="trickbd-seo-audit-case-study.html">SEO Audit Case Study</a>
+        <a href="https://sayemseo.com" target="_blank" rel="noopener" class="btn-cta">Visit sayemseo.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge status">&#10003; Completed Client Project</span>
+        <span class="badge">On-Page &amp; Semantic SEO</span>
+        <span class="badge">B2B Commercial Safety Signage</span>
+      </div>
+      <h1>Site-Wide On-Page SEO &amp; Semantic Restructuring for Evaclite.com</h1>
+      <p class="lead">
+        A comprehensive, zero-disruption on-page optimization across 14+ core commercial, use-case, product range, and blog pages—aligning search intent, metadata, heading hierarchies, internal links, and social sharing signals without sacrificing existing URL equity.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">Client Website</div>
+          <div class="meta-value"><a href="https://evaclite.com" target="_blank" rel="noopener">evaclite.com</a></div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Engagement Channel</div>
+          <div class="meta-value">Fiverr Client Project</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Role &amp; Execution</div>
+          <div class="meta-value">Solo On-Page SEO Specialist</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Pages Optimized</div>
+          <div class="meta-value">14+ Core URLs &amp; Blog Hubs</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Console Performance -->
+  <section id="performance">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Search Visibility &amp; Traffic Data</div>
+        <h2 class="section-title">Google Search Console Performance Snapshots</h2>
+        <p class="section-subtitle">
+          Organic Web Search performance metrics tracked across 3-month and 7-day reporting windows.
+        </p>
+      </div>
+
+      <div class="gsc-grid">
+        <!-- 3-Month Card -->
+        <div class="gsc-card">
+          <div class="gsc-card-head">
+            <span class="gsc-title">Quarterly Search Performance</span>
+            <span class="gsc-pill">Last 3 Months &middot; Web</span>
+          </div>
+          <div class="kpi-row">
+            <div class="kpi-box clicks">
+              <div class="kpi-label">Total Clicks</div>
+              <div class="kpi-number">8K</div>
+            </div>
+            <div class="kpi-box impressions">
+              <div class="kpi-label">Total Impressions</div>
+              <div class="kpi-number">120K</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label">Average CTR</div>
+              <div class="kpi-number">6.7%</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label">Average Position</div>
+              <div class="kpi-number">23.2</div>
+            </div>
+          </div>
+          <p class="gsc-note">
+            Captures sustained organic visibility across commercial product lines, directional signage queries, and industry use cases.
+          </p>
+        </div>
+
+        <!-- 7-Day Card -->
+        <div class="gsc-card">
+          <div class="gsc-card-head">
+            <span class="gsc-title">Recent Weekly Activity</span>
+            <span class="gsc-pill">Last 7 Days &middot; Web</span>
+          </div>
+          <div class="kpi-row">
+            <div class="kpi-box clicks">
+              <div class="kpi-label">Total Clicks</div>
+              <div class="kpi-number">700</div>
+            </div>
+            <div class="kpi-box impressions">
+              <div class="kpi-label">Total Impressions</div>
+              <div class="kpi-number">9K</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label">Average CTR</div>
+              <div class="kpi-number">7.8%</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label">Average Position</div>
+              <div class="kpi-number">18.9</div>
+            </div>
+          </div>
+          <p class="gsc-note">
+            Reflects recent 7-day search impressions and ranking position movement across active indexed pages.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Context & Strategy -->
+  <section id="strategy" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Diagnosis &amp; Approach</div>
+        <h2 class="section-title">Context, Constraints &amp; SEO Strategy</h2>
+        <p class="section-subtitle">
+          Balancing high-impact semantic improvements with strict URL preservation on established product pages.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>The Challenge</h3>
+          <p>
+            Evaclite manufactures specialized dynamic exit and directional safety signage for commercial buildings, hotels, and tunnels—including flagship product lines such as the <strong>Vienna, Monaco, Barcelona, and Athena</strong> ranges.
+          </p>
+          <p>
+            Although the website featured strong product offerings, key commercial and informational pages lacked defined focus keyphrases, structured heading hierarchies, contextual internal links, and standardized metadata + Open Graph tags needed to maximize click-through rates and semantic relevance.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Strategic Pillars</h3>
+          <ul class="checklist">
+            <li><strong>Intent-Driven Keyword Mapping:</strong> Assigned distinct focus keyphrases and semantic synonyms to core commercial, product, and vertical pages.</li>
+            <li><strong>Surgical URL &amp; Heading Fixes:</strong> Updated URL slugs and H1–H3 hierarchies strictly where commercial search intent required correction.</li>
+            <li><strong>Topical Internal Linking:</strong> Connected supporting blog articles directly to guides and high-value use-case pages using natural anchor text.</li>
+            <li><strong>CTR, Accessibility &amp; Social Polish:</strong> Standardized title/meta limits, descriptive image ALT attributes, custom Open Graph previews, and local Contact signals.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Execution Breakdown -->
+  <section id="execution">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Page-by-Page Implementation</div>
+        <h2 class="section-title">Execution Breakdown Across Site Sections</h2>
+        <p class="section-subtitle">
+          Every optimization shipped during the engagement, grouped by site funnel and functional role.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 22%;">Site Section</th>
+              <th style="width: 28%;">Pages &amp; URLs Covered</th>
+              <th style="width: 50%;">On-Page SEO Optimizations Shipped</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Core &amp; Brand Pages</strong></td>
+              <td>
+                <span class="url-tag">/</span>
+                <span class="url-tag">/about-us/</span>
+                <span class="url-tag">/contact/</span>
+              </td>
+              <td>
+                Defined primary focus keyphrases and semantic synonyms; rewrote SEO titles and meta descriptions within CTR character limits; added descriptive ALT text to key images; implemented custom Open Graph tags; embedded <strong>Google Maps</strong> on the Contact page to reinforce local SEO signals.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Use-Case Verticals</strong></td>
+              <td>
+                <span class="url-tag">/exit-signage-for-hotels/</span>
+                <span class="url-tag">/tunnel-signage/</span>
+              </td>
+              <td>
+                Updated the Hotel Exit Signage URL slug to align with commercial search intent; engineered logical <strong>H1–H3 heading structures</strong> for scannability; optimized metadata, descriptive image ALT attributes, and dedicated Open Graph social preview images.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Flagship Product Range</strong></td>
+              <td>
+                <strong>The Vienna Range</strong>
+              </td>
+              <td>
+                Executed full on-page restructuring: updated product URL slug for search intent, corrected and optimized the <strong>H1 heading</strong>, rewrote title &amp; meta description, added product image ALT text, and configured Open Graph tags.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Product Catalog</strong></td>
+              <td>
+                <span class="url-tag">/directional-safety-signage-systems/</span><br />
+                Monaco, Barcelona &amp; Athena Ranges
+              </td>
+              <td>
+                Optimized SEO titles, meta descriptions, focus keyphrases, descriptive product image ALT text, and Open Graph tags while intentionally preserving existing URLs and heading structures to protect established page equity.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Content &amp; Internal Linking</strong></td>
+              <td>
+                <span class="url-tag">/blog/</span> &amp; Blog Articles
+              </td>
+              <td>
+                Optimized blog hub metadata and Open Graph tags; built contextual internal link pathways connecting related articles to core guides and commercial use-case pages using keyword-relevant, natural anchor text.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Utility &amp; Support</strong></td>
+              <td>
+                <span class="url-tag">/news/</span>
+                <span class="url-tag">/about-us/events/</span>
+                <span class="url-tag">/technical-support/</span>
+                <span class="url-tag">/privacy-policy/</span>
+              </td>
+              <td>
+                Standardized SEO titles, meta descriptions, descriptive ALT attributes, and Open Graph tags across secondary and support pages for consistent site-wide indexing and social sharing presentation.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="scope-box">
+        <strong>Scope Discipline Note:</strong> URL slug and heading updates were applied selectively only where commercial search intent required them (<em>The Vienna Range</em> and <em>Hotel Exit Signage</em>). Existing URLs on established product ranges were preserved intact. Technical server audits, backlink outreach, and net-new copywriting were outside the agreed engagement scope.
+      </div>
+    </div>
+  </section>
+
+  <!-- Deliverables -->
+  <section id="deliverables" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Core Competencies Demonstrated</div>
+        <h2 class="section-title">On-Page SEO Elements Delivered</h2>
+      </div>
+
+      <div class="deliverables-grid">
+        <div class="deliv-item">
+          <h4>Title &amp; Meta Engineering</h4>
+          <p>Character-calibrated titles and meta descriptions crafted to clarify page relevance and improve organic SERP CTR.</p>
+        </div>
+        <div class="deliv-item">
+          <h4>Semantic Keyword Mapping</h4>
+          <p>Clear focus keyphrases paired with natural synonyms across commercial product lines, use cases, and core pages.</p>
+        </div>
+        <div class="deliv-item">
+          <h4>Selective URL &amp; H1–H3 Cleanup</h4>
+          <p>Targeted slug and heading restructuring on priority commercial pages without introducing unnecessary site-wide redirects.</p>
+        </div>
+        <div class="deliv-item">
+          <h4>Contextual Internal Linking</h4>
+          <p>Natural anchor-text pathways linking informational blog content to commercial guides and vertical landing pages.</p>
+        </div>
+        <div class="deliv-item">
+          <h4>Image SEO &amp; Accessibility</h4>
+          <p>Descriptive, keyword-aware ALT attributes across homepage, product, contact, and support visuals.</p>
+        </div>
+        <div class="deliv-item">
+          <h4>Open Graph &amp; Local Signals</h4>
+          <p>Custom OG titles, descriptions, and preview images across all key URLs, plus Google Maps integration on Contact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Interlinked Case Study -->
+  <div class="container">
+    <div class="card" style="margin-top: 2rem; border-left: 4px solid var(--primary); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem;">
+      <div style="max-width: 660px;">
+        <div class="section-eyebrow" style="margin-bottom: 0.25rem;">Connected Portfolio Case Study</div>
+        <h3 style="margin-bottom: 0.35rem;">See How I Diagnose SEO Gaps: Trickbd.com SEO Audit</h3>
+        <p style="margin-bottom: 0;">
+          Pairs with this live on-page implementation by showing how keyword intent, missing H1s and meta descriptions, image/URL issues, and backlink profiles are audited and prioritized before execution.
+        </p>
+      </div>
+      <a href="trickbd-seo-audit-case-study.html" class="btn-cta" style="padding: 0.7rem 1.25rem;">View Audit Case Study &rarr;</a>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="container">
+    <div class="footer-cta">
+      <div>
+        <h2>Need Clean, Measurable On-Page or Technical SEO?</h2>
+        <p>
+          I help B2B brands, e-commerce stores, and service websites improve search visibility, crawl architecture, and organic click-through rates.
+        </p>
+      </div>
+      <div class="footer-actions">
+        <a href="https://sayemseo.com" target="_blank" rel="noopener" class="btn-light">Explore Full Portfolio</a>
+        <a href="https://sayemseo.com" target="_blank" rel="noopener" class="btn-outline-light">Request an SEO Audit</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Md Sayem Al Mamun &middot; On-Page &amp; Technical SEO Specialist &middot; <a href="https://sayemseo.com" target="_blank" rel="noopener">sayemseo.com</a>
+  </footer>
+
+</body>
+</html>
